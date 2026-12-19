@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Master The Bouncing Ball</title>
+    <link rel="stylesheet" href="home.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Top Navigation Bar -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="brand">
+                <span class="brand-badge">MB</span>
+                <span class="brand-name">MasterTheBall</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu" aria-expanded="false">☰</button>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html" class="active">Home</a>
+                <a href="../module/modules.html">Modules</a>
+                <a href="../tutorial videos/tutorials.html">Tutorial Videos</a>
+                <a href="../quiz/quiz.html">Quiz</a>
+            </nav>
+
+            <div class="nav-right">
+                <a href="../module/modules.html#mod1" class="portal-btn">🎯 Bouncing Lab</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-wrapper">
+
+        <!-- Hero Section with Live Mini Canvas -->
+        <section class="hero-card hero-split">
+            <div class="hero-text">
+                <span class="section-pill">IM22103 • INTERACTIVE 2D ANIMATION</span>
+                <h1>Master The <span>Bouncing Ball</span></h1>
+                <p>Learn the foundational principles of 2D animation through interactive physics simulators, guided video lessons, and a 10-question mastery quiz.</p>
+                <div class="hero-actions">
+                    <a href="../module/modules.html" class="btn-primary">Start Learning →</a>
+                    <a href="../tutorial videos/tutorials.html" class="btn-secondary">Watch Videos</a>
+                </div>
+            </div>
+
+            <div class="hero-demo">
+                <div class="demo-header">
+                    <span>LIVE PREVIEW</span>
+                    <button type="button" id="dropDemoBtn" class="btn-pill-gold">↺ Replay Drop</button>
+                </div>
+                <canvas id="heroCanvas" width="320" height="210"></canvas>
+                <span class="canvas-hint">Click canvas or button to drop</span>
+            </div>
+        </section>
+
+        <!-- Section Header -->
+        <div class="section-heading">
+            <div class="heading-left">
+                <span class="dot"></span>
+                <h2>01. Explore the Learning Path</h2>
+            </div>
+            <span class="heading-tag">3 Interactive Sections</span>
+        </div>
+
+        <!-- 3 Feature Cards Linking to Each Subfolder -->
+        <section class="features-grid">
+            <a href="../module/modules.html" class="feature-card">
+                <div class="card-meta">
+                    <span class="mod-num">SECTION 01</span>
+                    <span class="mod-tag">SIMULATORS</span>
+                </div>
+                <h3>Interactive Modules</h3>
+                <p>Experiment with gravity, onion skinning, squash &amp; stretch elasticity, and parabolic trajectory arcs directly in your browser.</p>
+                <span class="card-status">Open Modules →</span>
+            </a>
+
+            <a href="../tutorial videos/tutorials.html" class="feature-card">
+                <div class="card-meta">
+                    <span class="mod-num">SECTION 02</span>
+                    <span class="mod-tag">VIDEO LESSONS</span>
+                </div>
+                <h3>Tutorial Videos</h3>
+                <p>Watch concise breakdowns covering Timing &amp; Spacing, Squash &amp; Stretch volume preservation, and forward momentum.</p>
+                <span class="card-status">Watch Tutorials →</span>
+            </a>
+
+            <a href="../quiz/quiz.html" class="feature-card">
+                <div class="card-meta">
+                    <span class="mod-num">SECTION 03</span>
+                    <span class="mod-tag">ASSESSMENT</span>
+                </div>
+                <h3>Knowledge Quiz</h3>
+                <p>Challenge yourself with 10 instant-feedback questions across all three modules and view your final score breakdown.</p>
+                <span class="card-status">Take the Quiz →</span>
+            </a>
+        </section>
+
+        <!-- Quick Stats Row -->
+        <section class="stats-bar">
+            <div class="stat-item">
+                <strong>3</strong>
+                <span>Core Modules</span>
+            </div>
+            <div class="stat-item">
+                <strong>3</strong>
+                <span>Live Simulators</span>
+            </div>
+            <div class="stat-item">
+                <strong>3</strong>
+                <span>Video Lessons</span>
+            </div>
+            <div class="stat-item">
+                <strong>10</strong>
+                <span>Quiz Questions</span>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <p>© 2026 Master The Bouncing Ball • IM22103 Multimedia Web Programming</p>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="../module/modules.html">Modules</a>
+                <a href="../quiz/quiz.html">Quiz</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="home.js"></script>
+</body>
+</html>
