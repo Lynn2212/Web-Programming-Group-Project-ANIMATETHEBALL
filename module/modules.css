@@ -1,6 +1,4 @@
-/* =========================================
-   THEME VARIABLES (Dark Mode + Purple/Gold)
-   ========================================= */
+
 :root {
     --bg-dark: #09090b;
     --card-bg: #121216;
@@ -33,9 +31,7 @@ body.page-loaded {
     opacity: 1;
 }
 
-/* =========================================
-   TOP NAVBAR
-   ========================================= */
+
 .navbar {
     background-color: rgba(9, 9, 11, 0.92);
     backdrop-filter: blur(10px);
@@ -121,9 +117,7 @@ body.page-loaded {
     cursor: pointer;
 }
 
-/* =========================================
-   MAIN WRAPPER & HERO BANNER
-   ========================================= */
+
 .main-wrapper {
     max-width: 1150px;
     margin: 2rem auto;
@@ -184,9 +178,7 @@ body.page-loaded {
     font-size: 0.98rem;
 }
 
-/* =========================================
-   SECTION HEADING & 3 MODULE CARDS
-   ========================================= */
+
 .section-heading {
     display: flex;
     justify-content: space-between;
@@ -287,9 +279,7 @@ body.page-loaded {
     color: var(--purple-neon);
 }
 
-/* =========================================
-   WORKSPACE PANEL (Theory + Simulator)
-   ========================================= */
+
 .workspace-panel {
     display: none;
     background-color: var(--card-bg);
@@ -540,9 +530,6 @@ canvas {
     color: #fff;
 }
 
-/* =========================================
-   BOTTOM PROGRESSION BAR & FOOTER
-   ========================================= */
 .bottom-cta {
     display: flex;
     justify-content: space-between;
@@ -617,9 +604,7 @@ canvas {
     color: var(--gold-accent);
 }
 
-/* =========================================
-   BOUNCING BALL ARC PAGE TRANSITION
-   ========================================= */
+
 #ballTransitionOverlay {
     position: fixed;
     inset: 0;
@@ -680,9 +665,6 @@ canvas {
     to { transform: scale(1.25); opacity: 1; }
 }
 
-/* =========================================
-   INTERACTIVE STUDIO BACKGROUND CANVAS
-   ========================================= */
 #bgStudioCanvas {
     position: fixed;
     inset: 0;
@@ -704,9 +686,7 @@ canvas {
     z-index: 1000;
 }
 
-/* =========================================
-   INTERACTIVE SCROLL TIMELINE & REVEAL
-   ========================================= */
+
 #scrollTimelineTrack {
     position: fixed;
     top: 0;
@@ -750,9 +730,7 @@ canvas {
     transform: translateY(0) scale(1);
 }
 
-/* =========================================
-   FLOATING BOUNCING BALL BACK-TO-TOP BUTTON
-   ========================================= */
+
 #backToTopBallBtn {
     position: fixed;
     right: 1.5rem;
@@ -817,9 +795,7 @@ canvas {
     }
 }
 
-/* =========================================
-   RESPONSIVE DESIGN
-   ========================================= */
+
 @media (max-width: 900px) {
     .module-cards-grid,
     .workspace-grid {
