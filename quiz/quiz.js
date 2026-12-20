@@ -269,9 +269,6 @@ document.getElementById("menuToggle").addEventListener("click", () => {
 
 renderQuestions();
 
-// ==========================================
-// INTERACTIVE BOUNCING BALL ARC TRANSITION
-// ==========================================
 (function initBallPageTransition() {
     let overlay = document.getElementById('ballTransitionOverlay');
     let tCanvas = document.getElementById('transitionCanvas');
@@ -540,9 +537,7 @@ renderQuestions();
     });
 })();
 
-// ==========================================
-// INTERACTIVE STUDIO BACKGROUND CANVAS
-// ==========================================
+
 (function initInteractiveBackground() {
     let bgCanvas = document.getElementById('bgStudioCanvas');
     if (!bgCanvas) {
@@ -808,9 +803,6 @@ renderQuestions();
     requestAnimationFrame(renderBg);
 })();
 
-// ==========================================
-// INTERACTIVE SCROLL TIMELINE & REVEAL
-// ==========================================
 (function initInteractiveScroll() {
     let track = document.getElementById('scrollTimelineTrack');
     let fill = document.getElementById('scrollTimelineFill');
@@ -908,9 +900,6 @@ renderQuestions();
     }
 })();
 
-// ==========================================
-// FLOATING BOUNCING BALL BACK-TO-TOP BUTTON
-// ==========================================
 (function initBackToTopBall() {
     let topBtn = document.getElementById('backToTopBallBtn');
     if (!topBtn) {
