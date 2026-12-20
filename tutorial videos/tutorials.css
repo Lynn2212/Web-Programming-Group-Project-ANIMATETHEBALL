@@ -64,9 +64,7 @@
 .video-credit a:hover { color: var(--gold-accent); }
 @media (max-width: 600px) { .video-credit { padding: 0.6rem 1.1rem 0.9rem; } }
 
-/* =========================================
-   INTERACTIVE STUDIO BACKGROUND CANVAS
-   ========================================= */
+
 #bgStudioCanvas {
     position: fixed;
     inset: 0;
@@ -88,9 +86,7 @@
     z-index: 1000;
 }
 
-/* =========================================
-   INTERACTIVE SCROLL TIMELINE & REVEAL
-   ========================================= */
+
 #scrollTimelineTrack {
     position: fixed;
     top: 0;
@@ -134,9 +130,7 @@
     transform: translateY(0) scale(1);
 }
 
-/* =========================================
-   FLOATING BOUNCING BALL BACK-TO-TOP BUTTON
-   ========================================= */
+
 #backToTopBallBtn {
     position: fixed;
     right: 1.5rem;
