@@ -1,4 +1,4 @@
-// Mobile Navigation Toggle
+
 const menuToggle = document.getElementById('menuToggle');
 const navLinks = document.getElementById('navLinks');
 
@@ -9,7 +9,7 @@ if (menuToggle && navLinks) {
     });
 }
 
-// Hero Live Bouncing Ball Preview
+
 const canvas = document.getElementById('heroCanvas');
 const ctx = canvas.getContext('2d');
 const dropDemoBtn = document.getElementById('dropDemoBtn');
@@ -97,9 +97,7 @@ function drawFrame() {
 
 drawFrame();
 
-// ==========================================
-// INTERACTIVE BOUNCING BALL ARC TRANSITION
-// ==========================================
+
 (function initBallPageTransition() {
     let overlay = document.getElementById('ballTransitionOverlay');
     let tCanvas = document.getElementById('transitionCanvas');
@@ -368,9 +366,7 @@ drawFrame();
     });
 })();
 
-// ==========================================
-// INTERACTIVE STUDIO BACKGROUND CANVAS
-// ==========================================
+
 (function initInteractiveBackground() {
     let bgCanvas = document.getElementById('bgStudioCanvas');
     if (!bgCanvas) {
@@ -636,9 +632,6 @@ drawFrame();
     requestAnimationFrame(renderBg);
 })();
 
-// ==========================================
-// INTERACTIVE SCROLL TIMELINE & REVEAL
-// ==========================================
 (function initInteractiveScroll() {
     let track = document.getElementById('scrollTimelineTrack');
     let fill = document.getElementById('scrollTimelineFill');
@@ -736,9 +729,6 @@ drawFrame();
     }
 })();
 
-// ==========================================
-// FLOATING BOUNCING BALL BACK-TO-TOP BUTTON
-// ==========================================
 (function initBackToTopBall() {
     let topBtn = document.getElementById('backToTopBallBtn');
     if (!topBtn) {
