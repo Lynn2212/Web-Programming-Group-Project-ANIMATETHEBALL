@@ -1,6 +1,4 @@
-// ==========================================
-// 1. MOBILE MENU & MODULE TAB SWITCHING
-// ==========================================
+
 const menuToggle = document.getElementById('menuToggle');
 const navLinks = document.getElementById('navLinks');
 
@@ -72,9 +70,7 @@ function drawStage(ctx, width, height, floorY) {
     ctx.stroke();
 }
 
-// ==========================================
-// 2. MODULE 1: TIMING & SPACING SIMULATOR
-// ==========================================
+
 const c1 = document.getElementById('canvasMod1');
 const ctx1 = c1.getContext('2d');
 const gravSlider = document.getElementById('gravSlider');
@@ -127,9 +123,6 @@ function loopMod1() {
 }
 loopMod1();
 
-// ==========================================
-// 3. MODULE 2: SQUASH & STRETCH SIMULATOR
-// ==========================================
 const c2 = document.getElementById('canvasMod2');
 const ctx2 = c2.getContext('2d');
 const squashSlider = document.getElementById('squashSlider');
@@ -191,9 +184,6 @@ function loopMod2() {
 }
 loopMod2();
 
-// ==========================================
-// 4. MODULE 3: ARCS & MOMENTUM SIMULATOR
-// ==========================================
 const c3 = document.getElementById('canvasMod3');
 const ctx3 = c3.getContext('2d');
 const thrustSlider = document.getElementById('thrustSlider');
@@ -251,9 +241,6 @@ function loopMod3() {
 }
 loopMod3();
 
-// ==========================================
-// INTERACTIVE BOUNCING BALL ARC TRANSITION
-// ==========================================
 (function initBallPageTransition() {
     let overlay = document.getElementById('ballTransitionOverlay');
     let tCanvas = document.getElementById('transitionCanvas');
@@ -522,9 +509,7 @@ loopMod3();
     });
 })();
 
-// ==========================================
-// INTERACTIVE STUDIO BACKGROUND CANVAS
-// ==========================================
+
 (function initInteractiveBackground() {
     let bgCanvas = document.getElementById('bgStudioCanvas');
     if (!bgCanvas) {
@@ -790,9 +775,7 @@ loopMod3();
     requestAnimationFrame(renderBg);
 })();
 
-// ==========================================
-// INTERACTIVE SCROLL TIMELINE & REVEAL
-// ==========================================
+
 (function initInteractiveScroll() {
     let track = document.getElementById('scrollTimelineTrack');
     let fill = document.getElementById('scrollTimelineFill');
@@ -890,9 +873,6 @@ loopMod3();
     }
 })();
 
-// ==========================================
-// FLOATING BOUNCING BALL BACK-TO-TOP BUTTON
-// ==========================================
 (function initBackToTopBall() {
     let topBtn = document.getElementById('backToTopBallBtn');
     if (!topBtn) {
