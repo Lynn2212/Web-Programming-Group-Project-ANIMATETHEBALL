@@ -1,6 +1,4 @@
-/* =========================================
-   THEME VARIABLES (Dark Mode + Purple/Gold)
-   ========================================= */
+
 :root {
     --bg-dark: #09090b;
     --card-bg: #121216;
@@ -33,9 +31,7 @@ body.page-loaded {
     opacity: 1;
 }
 
-/* =========================================
-   TOP NAVBAR
-   ========================================= */
+
 .navbar {
     background-color: rgba(9, 9, 11, 0.92);
     backdrop-filter: blur(10px);
@@ -121,9 +117,6 @@ body.page-loaded {
     cursor: pointer;
 }
 
-/* =========================================
-   MAIN WRAPPER & HERO BANNER
-   ========================================= */
 .main-wrapper {
     max-width: 1150px;
     margin: 2rem auto;
@@ -248,9 +241,7 @@ body.page-loaded {
     border-radius: 999px;
 }
 
-/* =========================================
-   SECTION HEADING & QUIZ CARDS
-   ========================================= */
+
 .section-heading {
     display: flex;
     justify-content: space-between;
@@ -427,9 +418,7 @@ body.page-loaded {
     color: var(--text-muted);
 }
 
-/* =========================================
-   SUMMARY CARD & BOTTOM CTA & FOOTER
-   ========================================= */
+
 .summary-card {
     margin-top: 2rem;
     background: linear-gradient(145deg, #161224 0%, #121216 100%);
@@ -558,9 +547,6 @@ body.page-loaded {
     margin-left: 1.2rem;
 }
 
-/* =========================================
-   BOUNCING BALL ARC PAGE TRANSITION
-   ========================================= */
 #ballTransitionOverlay {
     position: fixed;
     inset: 0;
@@ -621,9 +607,6 @@ body.page-loaded {
     to { transform: scale(1.25); opacity: 1; }
 }
 
-/* =========================================
-   INTERACTIVE STUDIO BACKGROUND CANVAS
-   ========================================= */
 #bgStudioCanvas {
     position: fixed;
     inset: 0;
@@ -645,9 +628,6 @@ body.page-loaded {
     z-index: 1000;
 }
 
-/* =========================================
-   INTERACTIVE SCROLL TIMELINE & REVEAL
-   ========================================= */
 #scrollTimelineTrack {
     position: fixed;
     top: 0;
@@ -691,9 +671,6 @@ body.page-loaded {
     transform: translateY(0) scale(1);
 }
 
-/* =========================================
-   FLOATING BOUNCING BALL BACK-TO-TOP BUTTON
-   ========================================= */
 #backToTopBallBtn {
     position: fixed;
     right: 1.5rem;
@@ -758,9 +735,6 @@ body.page-loaded {
     }
 }
 
-/* =========================================
-   RESPONSIVE DESIGN (TABLET & PHONE)
-   ========================================= */
 @media (max-width: 850px) {
     .opts-grid,
     .summary-grid {
